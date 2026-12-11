@@ -1,0 +1,32 @@
+site_name: Actividad 2.1 · Despliegue de sitios estáticos
+site_description: Documentación de los ejercicios 1B, 2B, 3B y 4B
+site_author: Diego Pelayo
+site_url: https://dpelayog.github.io/actividad21-4A/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+  palette:
+    primary: indigo
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B · S3: ejercicio1B.md
+  - Ejercicio 2B · Amplify + GitHub: ejercicio2B.md
+  - Ejercicio 3B · Amplify sin Git: ejercicio3B.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
